@@ -1,0 +1,7 @@
+[
+  {"id": "SKU-001", "name": "Cold Brew Coffee 500ml", "price": 249, "cost": 90, "stock": 120, "category": "Beverages", "tags": ["bestseller", "coffee"]},
+  {"id": "SKU-002", "name": "Ceramic Coffee Mug", "price": 399, "cost": 150, "stock": 60, "category": "Accessories", "tags": ["gift", "coffee"]},
+  {"id": "SKU-003", "name": "Coffee Bean Sampler Pack", "price": 899, "cost": 380, "stock": 25, "category": "Beverages", "tags": ["premium", "coffee"]},
+  {"id": "SKU-004", "name": "Reusable Steel Straw Set", "price": 149, "cost": 45, "stock": 200, "category": "Accessories", "tags": ["eco", "cheap"]},
+  {"id": "SKU-005", "name": "Barista Frother", "price": 1299, "cost": 520, "stock": 15, "category": "Equipment", "tags": ["premium", "coffee"]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "CUST-01", "name": "Aarav Sharma", "email": "aarav@example.com", "contact": "+919000000001", "last_order_days_ago": 3, "lifetime_value": 2400, "last_items": ["SKU-001"]},
+  {"id": "CUST-02", "name": "Diya Patel", "email": "diya@example.com", "contact": "+919000000002", "last_order_days_ago": 47, "lifetime_value": 5200, "last_items": ["SKU-003", "SKU-002"]},
+  {"id": "CUST-03", "name": "Kabir Rao", "email": "kabir@example.com", "contact": "+919000000003", "last_order_days_ago": 92, "lifetime_value": 800, "last_items": ["SKU-004"]},
+  {"id": "CUST-04", "name": "Meera Nair", "email": "meera@example.com", "contact": "+919000000004", "last_order_days_ago": 12, "lifetime_value": 9800, "last_items": ["SKU-005", "SKU-001"]}
+]
